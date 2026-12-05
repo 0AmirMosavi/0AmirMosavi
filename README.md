@@ -1,5 +1,5 @@
 <div align="center">
-<img src="linkedin-banner.png" alt="Amir Mosavi" width="100%" />
+
 # Hi, I'm Amir 👋
 
 ### Front-end Developer
