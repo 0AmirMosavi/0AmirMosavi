@@ -25,7 +25,7 @@ I build modern, responsive and clean websites using HTML, CSS and Tailwind CSS.
 
 ### 🛠️ Technologies & Tools
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,git,github" />
 
 ---
 
