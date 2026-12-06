@@ -30,25 +30,20 @@
 </div>
 
 ---
-
-<h2>📫 Connect With Me</h2>
+<h2 align="center">📫 Connect With Me</h2>
 
 <div align="center">
 
   <a href="https://www.linkedin.com/in/amir-mosavi-350053418">
-    LinkedIn
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-
-  &nbsp; | &nbsp;
 
   <a href="https://t.me/amir_f_dev">
-    Telegram
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
 
-  &nbsp; | &nbsp;
-
   <a href="mailto:amir15hoseein85@gmail.com">
-    Email
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
 </div>
