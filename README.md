@@ -1,16 +1,62 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**0AmirMosavi/0AmirMosavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>Hi, I'm Amir Mosavi 👋</h1>
 
-Here are some ideas to get you started:
+  <h3>Front-end Developer</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>
+    Passionate about building modern and responsive websites.
+  </p>
+
+</div>
+
+---
+
+<h2>👨‍💻 About Me</h2>
+
+- I'm a Front-end Developer.
+- I enjoy creating clean and responsive websites.
+- Currently improving my HTML, CSS and Tailwind CSS skills.
+- Learning Git and GitHub.
+
+---
+
+<h2>🛠️ Skills & Tools</h2>
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,git,github" />
+
+</div>
+
+---
+
+<h2>📫 Connect With Me</h2>
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/amir-mosavi-350053418">
+    LinkedIn
+  </a>
+
+  &nbsp; | &nbsp;
+
+  <a href="https://t.me/amir_f_dev">
+    Telegram
+  </a>
+
+  &nbsp; | &nbsp;
+
+  <a href="mailto:amir15hoseein85@gmail.com">
+    Email
+  </a>
+
+</div>
+
+---
+
+<div align="center">
+
+  <h3>Thanks for visiting my profile! ⭐</h3>
+
+</div>
