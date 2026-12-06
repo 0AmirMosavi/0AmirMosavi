@@ -1,5 +1,5 @@
 <div align="center">
-
+<img src="linkedin-banner-rtl-mirror.png" />
   <h1>Hi, I'm Amir Mosavi 👋</h1>
 
   <h3>Front-end Developer</h3>
